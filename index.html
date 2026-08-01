@@ -194,39 +194,5 @@
                     item.onclick = function() {
                         item.classList.add('pop-anim');
                         setTimeout(() => {
-                            item.style.visibility = 'hidden';
-                            showSecretModal(secret);
-                        }, 300);
-                    };
-                    grid.appendChild(item);
-                });
-
-            } catch(e) {
-                alert("Surprise link me koi dikkat hai ya link toot gaya hai!");
-            }
-        }
-
-        function showSecretModal(secret) {
-            document.getElementById('modalText').innerText = secret.msg;
-            
-            const imgBox = document.getElementById('modalPhotoContainer');
-            if(secret.img) {
-                document.getElementById('modalPhoto').src = secret.img;
-                imgBox.classList.remove('hidden');
-            } else {
-                imgBox.classList.add('hidden');
-            }
-
-            document.getElementById('messageModal').classList.remove('hidden');
-            
-            // Confetti effect
-            confetti({ particleCount: 50, spread: 60, origin: { y: 0.7 } });
-        }
-
-        function closeModal() {
-            document.getElementById('messageModal').classList.add('hidden');
-        }
-    </script>
-</body>
-  </html>
+                            item.
   
